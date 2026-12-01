@@ -3,15 +3,22 @@
 Juan pidió: **1 vez por semana se crea contenido con Buzzy y se sube**. Ejemplo aprobado por Juan:
 `reels/2026-11-21-administracion-buzzy.mp4` con su spec `contenido/2026-11-21-reel-administracion-buzzy.json`.
 
-## Límites de créditos (obligatorios)
-- Tope de Juan: **2,000 créditos de Buzzy al mes** (de 3,600). No se puede consultar el saldo desde la API.
-- Por eso: **1 Reel con Buzzy por semana, máximo 5 por mes**. Por Reel: 1 imagen de referencia + máximo 4 clips de video de 6 s
-  + 1 voz + 1 música. Máximo 1 reintento por clip que salga mal. Nunca generar variantes "por si acaso".
-- Anotar en `BUZZY_USO.md` cada generación (fecha, tipo, modelo, duración) para llevar la cuenta.
+## Créditos (regla vigente desde 2026-12-01, indicada por Juan)
+- Se hace **1 Reel con Buzzy cada semana**, sin tope mensual fijo.
+- Por Reel: 1 imagen de referencia + máximo 4 clips de video de 6 s + 1 voz + 1 música. Máximo 1 reintento por clip que
+  salga mal. Nunca generar variantes "por si acaso".
+- **Si Buzzy rechaza una generación por falta de créditos/saldo**: no reintentes, haz ese Reel con `tools/gen.py` y
+  **avísale a Juan claramente** ("Buzzy ya no tiene créditos para video") en el resumen. No vuelvas a intentar Buzzy
+  hasta la semana siguiente.
+- Anota en `BUZZY_USO.md` cada generación (fecha, tipo, modelo, duración).
 
 ## Qué publicación se hace con Buzzy
 - La primera publicación tipo **Reel** de la semana que se está produciendo (según PLAN.md). Las demás siguen con `tools/gen.py`.
 - Cuenta dentro de las 20 publicaciones del mes (no es adicional).
+- Si la semana siguiente YA está programada (REGISTRO.md cubre los próximos 8 días), no crees publicaciones nuevas:
+  toma el primer Reel programado de esos días que no sea Buzzy, hazlo con Buzzy usando su mismo tema y datos, y
+  **reemplázalo** en Metricool con `updateScheduledPost` (misma fecha, hora y texto; media nueva; `isAiGenerated: true`).
+  Actualiza su fila en REGISTRO.md con el ID nuevo y "(Buzzy, Hecho con IA)".
 
 ## Paso a paso
 1. `load_workflow` no es necesario. Usa el proyecto de Buzzy existente o crea uno con `create_project` ("UDEP Connect - Reels <mes>").
