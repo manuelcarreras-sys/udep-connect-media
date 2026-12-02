@@ -23,6 +23,8 @@
 | 2026-11-29 18:00 | Reel | Lic. Centros de Salud | ¿Te gustaría dirigir una clínica? | contenido/2026-11-29-reel-centros-salud.json | 432285360 |
 | 2026-11-30 19:00 | Reel | General | ¿Tu propósito 2027 es estudiar? Inscríbete desde hoy | contenido/2026-11-30-reel-empieza-2027.json | 432285367 |
 
+Nota 2026-12-01: las publicaciones del 27 y 28 de noviembre salieron en Facebook, pero en Instagram quedaron con ERROR ("Instagram restricted activity on the account").
+
 Nota 2026-11-17: las publicaciones del 18 al 25 de noviembre se rehicieron con el diseño de dispositivos (archivos -v2) y se actualizaron en Metricool sin cambiar fecha, hora ni texto; por eso cambiaron sus IDs.
 
 **Conteo noviembre 2026: 20 de 20 (mes completo)**
@@ -36,5 +38,10 @@ Nota 2026-11-17: las publicaciones del 18 al 25 de noviembre se rehicieron con e
 | 2026-12-03 19:00 | Reel | Bachillerato | Tu prepa, desde tu celular | contenido/2026-12-03-reel-bachillerato-celular.json | 441166602 |
 | 2026-12-05 18:00 | Carrusel (5) | General | ¿Qué es el RVOE? | contenido/2026-12-05-carrusel-rvoe.json | 441166609 |
 | 2026-12-07 19:00 | Reel | Maestría en Educación | ¿Das clases? Sube de nivel | contenido/2026-12-07-reel-maestria-educacion.json | 441166625 |
+| 2026-12-08 19:00 | Carrusel (5) | Lic. Derecho | Lo que vas a dominar en Derecho | contenido/2026-12-08-carrusel-derecho.json | 450371291 |
+| 2026-12-09 19:00 | Reel | General | ¿Cómo es estudiar en línea? Plataforma 24/7 | contenido/2026-12-09-reel-plataforma.json | 450371299 |
+| 2026-12-10 19:00 | Carrusel (5) | Lic. Contaduría | 4 cosas que hace un contador público | contenido/2026-12-10-carrusel-contaduria.json | 450371309 |
+| 2026-12-12 18:00 | Reel | Bachillerato | ¿Te piden la prepa para un mejor trabajo? | contenido/2026-12-12-reel-bachillerato-trabajo.json | 450371321 |
+| 2026-12-14 19:00 | Carrusel (5) | Maestría en Derecho Penal | Sistema penal acusatorio y juicios orales | contenido/2026-12-14-carrusel-maestria-penal.json | 450371331 |
 
-**Conteo diciembre 2026: 5 de 20**
+**Conteo diciembre 2026: 10 de 20**
