@@ -1,0 +1,98 @@
+{
+  "fecha": "2026-12-03T19:00:00",
+  "salida": "reels/2026-12-03-bachillerato-celular-buzzy",
+  "voz": "/home/claude/buzzy/bach/voz.mp3",
+  "voz_inicio": 0.3,
+  "musica": "/home/claude/buzzy/bach/musica.mp3",
+  "musica_db": -17,
+  "banda": true,
+  "segmentos": [
+    {
+      "tipo": "clip",
+      "archivo": "/home/claude/buzzy/bach/clip1.mp4",
+      "dur": 4.3,
+      "textos": [
+        {
+          "t0": 0.2,
+          "t1": 4.3,
+          "texto": "¿Quieres terminar la prepa?",
+          "estilo": "grande"
+        }
+      ]
+    },
+    {
+      "tipo": "clip",
+      "archivo": "/home/claude/buzzy/bach/clip2.mp4",
+      "dur": 6.0,
+      "textos": [
+        {
+          "t0": 0.0,
+          "t1": 4.3,
+          "texto": "Bachillerato",
+          "pastilla": "100% EN LÍNEA",
+          "y": 520
+        },
+        {
+          "t0": 4.4,
+          "t1": 6.0,
+          "texto": "Desde tu celular",
+          "sin_salida": true,
+          "y": 520
+        }
+      ],
+      "banda": false
+    },
+    {
+      "tipo": "clip",
+      "archivo": "/home/claude/buzzy/bach/clip3.mp4",
+      "dur": 5.0,
+      "textos": [
+        {
+          "t0": 0.0,
+          "t1": 1.9,
+          "texto": "Sin traslados, a tu ritmo",
+          "y": 520
+        },
+        {
+          "t0": 2.1,
+          "t1": 5.0,
+          "texto": "Terminas en 2 años",
+          "pastilla": "RVOE ANTE LA SEGE",
+          "y": 1080
+        }
+      ],
+      "banda": false
+    },
+    {
+      "tipo": "clip",
+      "archivo": "/home/claude/buzzy/bach/clip4.mp4",
+      "dur": 4.0,
+      "textos": [
+        {
+          "t0": 0.0,
+          "t1": 4.0,
+          "texto": "Costo normal: $2,370 al mes",
+          "sin_salida": true
+        }
+      ]
+    },
+    {
+      "tipo": "tarjeta",
+      "dur": 5.4,
+      "escena": {
+        "tipo": "precio",
+        "normal": "$2,370 al mes",
+        "beca": "$1,300 al mes"
+      }
+    },
+    {
+      "tipo": "tarjeta",
+      "dur": 4.6,
+      "escena": {
+        "tipo": "cierre",
+        "programas": "Bachillerato en línea\ncon RVOE ante la SEGE"
+      }
+    }
+  ],
+  "texto": "Tu prepa, desde tu celular 📱 Termina el Bachillerato 100% en línea con UDEP Connect.\n\n✅ Estudias desde cualquier lugar y a tu propio ritmo\n✅ Ahorras tiempo y gastos de traslado\n✅ Plataforma abierta 24/7, desde tu celular o computadora\n✅ Seguimiento de tu avance y biblioteca digital\n✅ Terminas en 2 años, con validez oficial (RVOE ante la SEGE)\n\n📄 Requisito: certificado de secundaria\n\n💰 Costo normal: $2,370 al mes. Con Beca UDEP pagas solo $1,300 al mes y tu inscripción es GRATIS.\n\n📲 Pide informes por WhatsApp: 444 519 3359\n\n#UDEPConnect #PrepaEnLinea #BachilleratoEnLinea #TerminaTuPrepa #SanLuisPotosi #ValidezOficial"
+}
