@@ -35,7 +35,7 @@ Límite: 20 publicaciones. Sin repetir ganchos de noviembre.
 |---|---|---|---|---|---|
 | 1 | Mar 1 dic 19:00 | Reel | Lic. Mercadotecnia Internacional | ¿Te gustaría crear campañas que venden? | ✅ |
 | 2 | Mié 2 dic 19:00 | Carrusel | Maestría en Administración Empresarial | Para dirigir: qué dominas y dónde creces | ✅ |
-| 3 | Jue 3 dic 19:00 | Reel | Bachillerato | Tu prepa, desde tu celular (sin traslados) | ✅ |
+| 3 | Jue 3 dic 19:00 | Reel (Buzzy) | Bachillerato | Tu prepa, desde tu celular (sin traslados) | ✅ |
 | 4 | Sáb 5 dic 18:00 | Carrusel | General | ¿Qué es el RVOE? Revísalo antes de inscribirte | ✅ |
 | 5 | Lun 7 dic 19:00 | Reel | Maestría en Educación | ¿Das clases? Sube de nivel | ✅ |
 | 6 | Mar 8 dic 19:00 | Carrusel | Lic. Derecho | Lo que vas a dominar en Derecho en línea | ✅ |

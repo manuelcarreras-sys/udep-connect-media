@@ -35,7 +35,7 @@ Nota 2026-11-17: las publicaciones del 18 al 25 de noviembre se rehicieron con e
 |---|---|---|---|---|---|
 | 2026-12-01 19:00 | Reel | Lic. Mercadotecnia Internacional | ¿Te gustaría crear campañas que venden? | contenido/2026-12-01-reel-mercadotecnia.json | 441166565 |
 | 2026-12-02 19:00 | Carrusel (5) | Maestría en Administración Empresarial | Para dirigir: qué dominas y dónde creces | contenido/2026-12-02-carrusel-maestria-empresarial.json | 441166588 |
-| 2026-12-03 19:00 | Reel | Bachillerato | Tu prepa, desde tu celular | contenido/2026-12-03-reel-bachillerato-celular.json | 441166602 |
+| 2026-12-03 19:00 | Reel (Buzzy, Hecho con IA) | Bachillerato | Tu prepa, desde tu celular | contenido/2026-12-03-reel-bachillerato-celular-buzzy.json | 450414283 |
 | 2026-12-05 18:00 | Carrusel (5) | General | ¿Qué es el RVOE? | contenido/2026-12-05-carrusel-rvoe.json | 441166609 |
 | 2026-12-07 19:00 | Reel | Maestría en Educación | ¿Das clases? Sube de nivel | contenido/2026-12-07-reel-maestria-educacion.json | 441166625 |
 | 2026-12-08 19:00 | Carrusel (5) | Lic. Derecho | Lo que vas a dominar en Derecho | contenido/2026-12-08-carrusel-derecho.json | 450371291 |
@@ -43,5 +43,7 @@ Nota 2026-11-17: las publicaciones del 18 al 25 de noviembre se rehicieron con e
 | 2026-12-10 19:00 | Carrusel (5) | Lic. Contaduría | 4 cosas que hace un contador público | contenido/2026-12-10-carrusel-contaduria.json | 450371309 |
 | 2026-12-12 18:00 | Reel | Bachillerato | ¿Te piden la prepa para un mejor trabajo? | contenido/2026-12-12-reel-bachillerato-trabajo.json | 450371321 |
 | 2026-12-14 19:00 | Carrusel (5) | Maestría en Derecho Penal | Sistema penal acusatorio y juicios orales | contenido/2026-12-14-carrusel-maestria-penal.json | 450371331 |
+
+Nota 2026-12-01: el Reel del 3 de diciembre se rehízo con Buzzy y se reemplazó en Metricool (misma fecha, hora y texto); por eso cambió su ID.
 
 **Conteo diciembre 2026: 10 de 20**
