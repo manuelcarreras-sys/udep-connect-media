@@ -1,0 +1,60 @@
+{
+  "tipo": "reel",
+  "fecha": "2026-12-12T18:00:00",
+  "salida": "reels/2026-12-12-bachillerato-trabajo",
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "dur": 3.0,
+      "lineas": [
+        "¿Te piden la prepa",
+        "para un mejor trabajo?"
+      ],
+      "sub": "Termínala 100% en línea.",
+      "ilustracion": "movil"
+    },
+    {
+      "tipo": "pastilla",
+      "dur": 3.5,
+      "titulo": "Termina el",
+      "pastilla": "BACHILLERATO",
+      "materias": [
+        "Matemáticas",
+        "Comunicación",
+        "Ciencias"
+      ]
+    },
+    {
+      "tipo": "checks",
+      "dur": 4.0,
+      "titulo": "Con tu certificado",
+      "items": [
+        [
+          "Mejores empleos",
+          "certificado oficial"
+        ],
+        [
+          "Entrada a la universidad",
+          "sigue estudiando"
+        ],
+        [
+          "Sin dejar tu trabajo",
+          "plataforma 24/7"
+        ]
+      ]
+    },
+    {
+      "tipo": "precio",
+      "dur": 4.0,
+      "normal": "$2,370 al mes",
+      "beca": "$1,300 al mes",
+      "ilustracion": "phone"
+    },
+    {
+      "tipo": "cierre",
+      "dur": 4.5,
+      "programas": "Bachillerato en línea\ncon RVOE ante la SEGE"
+    }
+  ],
+  "texto": "¿Te piden la prepa para un mejor trabajo? 💼 Termina el Bachillerato 100% en línea con UDEP Connect, sin dejar tu empleo.\n\n✅ Accede a mejores empleos con tu certificado oficial\n✅ Continúa a la universidad cuando termines\n✅ Plataforma abierta 24/7, desde tu celular o computadora\n✅ Terminas en 2 años, con validez oficial (RVOE ante la SEGE)\n\n📄 Requisito: certificado de secundaria\n\n💰 Costo normal: $2,370 al mes. Con Beca UDEP pagas solo $1,300 al mes y tu inscripción es GRATIS.\n\n📲 Pide informes por WhatsApp: 444 519 3359\n\n#UDEPConnect #PrepaEnLinea #BachilleratoEnLinea #TerminaTuPrepa #SanLuisPotosi #ValidezOficial"
+}

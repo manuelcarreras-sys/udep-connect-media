@@ -1,0 +1,64 @@
+{
+  "tipo": "carrusel",
+  "fecha": "2026-12-08T19:00:00",
+  "salida": "carruseles/2026-12-08-derecho",
+  "slides": [
+    {
+      "tipo": "portada",
+      "etiqueta": "DERECHO",
+      "titulo": "Lo que vas a dominar en Derecho",
+      "sub": "Licenciatura 100% en línea · 3 años"
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Lo que vas a dominar",
+      "items": [
+        [
+          "Leyes locales y federales",
+          "e internacionales"
+        ],
+        [
+          "Argumentación jurídica",
+          "capacidad analítica sólida"
+        ],
+        [
+          "Oratoria y litigación oral",
+          "para defender un caso"
+        ],
+        [
+          "Medios alternos",
+          "resolución de conflictos"
+        ]
+      ]
+    },
+    {
+      "tipo": "lista",
+      "titulo": "¿Dónde puedes trabajar?",
+      "items": [
+        [
+          "Poder Judicial",
+          "federal o estatal"
+        ],
+        [
+          "Despachos y bufetes",
+          "asesor jurídico o postulante"
+        ],
+        [
+          "Área legal de empresas",
+          "industriales y de servicios"
+        ]
+      ]
+    },
+    {
+      "tipo": "precio",
+      "programa": "Licenciatura en Derecho",
+      "normal": "$4,300 al mes",
+      "beca": "$1,400 al mes"
+    },
+    {
+      "tipo": "cierre",
+      "titulo": "Estudia Derecho 100% en línea con validez oficial"
+    }
+  ],
+  "texto": "¿Qué vas a dominar si estudias Derecho? ⚖️ Conoce la Licenciatura en Derecho 100% en línea con UDEP Connect.\n\nLo que vas a dominar:\n• Leyes locales, federales e internacionales\n• Argumentación jurídica y capacidad analítica\n• Oratoria y litigación oral\n• Resolución de conflictos por vías alternas\n• Investigación jurídica\n\n¿Dónde puedes trabajar? Poder Judicial, despachos y bufetes, área legal de empresas, notarías y Poder Legislativo.\n\n✅ Terminas en 3 años, a tu ritmo\n✅ Validez oficial (RVOE ante la SEGE)\n\n💰 Costo normal: $4,300 al mes. Con Beca UDEP pagas solo $1,400 al mes y tu inscripción es GRATIS.\n\n📲 Pide informes por WhatsApp: 444 519 3359\n\n#UDEPConnect #Derecho #LicenciaturaEnLinea #SanLuisPotosi #EstudiaEnLinea #ValidezOficial"
+}

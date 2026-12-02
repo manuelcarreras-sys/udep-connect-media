@@ -1,0 +1,60 @@
+{
+  "tipo": "reel",
+  "fecha": "2026-12-09T19:00:00",
+  "salida": "reels/2026-12-09-plataforma",
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "dur": 3.0,
+      "lineas": [
+        "¿Cómo es",
+        "estudiar en línea?"
+      ],
+      "sub": "Así funciona UDEP Connect.",
+      "ilustracion": "clase"
+    },
+    {
+      "tipo": "pastilla",
+      "dur": 3.5,
+      "titulo": "Plataforma",
+      "pastilla": "ABIERTA 24/7",
+      "materias": [
+        "Clases",
+        "Tareas",
+        "Avance"
+      ]
+    },
+    {
+      "tipo": "checks",
+      "dur": 4.0,
+      "titulo": "Así estudias",
+      "items": [
+        [
+          "Entras cuando quieras",
+          "de día o de noche"
+        ],
+        [
+          "Celular o computadora",
+          "desde cualquier lugar"
+        ],
+        [
+          "Sin horarios fijos",
+          "a tu propio ritmo"
+        ]
+      ]
+    },
+    {
+      "tipo": "precio",
+      "dur": 4.0,
+      "titulo": "Licenciatura en línea",
+      "normal": "$4,300 al mes",
+      "beca": "$1,400 al mes"
+    },
+    {
+      "tipo": "cierre",
+      "dur": 4.5,
+      "programas": "Bachillerato · Licenciaturas\nMaestrías con RVOE"
+    }
+  ],
+  "texto": "¿Cómo es estudiar en línea con UDEP Connect? 💻 Así funciona:\n\n✅ Plataforma Moodle abierta 24/7: entras cuando quieras, de día o de noche\n✅ Estudias desde tu celular o computadora, desde cualquier lugar\n✅ Sin horarios fijos, a tu propio ritmo\n✅ Validez oficial (RVOE ante la SEGE)\n\n💰 Costo normal → con Beca UDEP:\n• Bachillerato: $2,370 → $1,300 al mes\n• Licenciatura: $4,300 → $1,400 al mes\n• Maestría: $4,320 → $2,120 al mes\nInscripción GRATIS.\n\n📲 Pide informes por WhatsApp: 444 519 3359\n\n#UDEPConnect #EstudiaEnLinea #Plataforma247 #SanLuisPotosi #ValidezOficial #EducacionEnLinea"
+}

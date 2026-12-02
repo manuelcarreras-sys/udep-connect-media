@@ -1,0 +1,64 @@
+{
+  "tipo": "carrusel",
+  "fecha": "2026-12-10T19:00:00",
+  "salida": "carruseles/2026-12-10-contaduria",
+  "slides": [
+    {
+      "tipo": "portada",
+      "etiqueta": "CONTADURÍA",
+      "titulo": "4 cosas que hace un contador público",
+      "sub": "Licenciatura 100% en línea · 3 años"
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Un contador público...",
+      "items": [
+        [
+          "Elabora estados financieros",
+          "de empresas y negocios"
+        ],
+        [
+          "Hace planeación fiscal",
+          "y cumple obligaciones"
+        ],
+        [
+          "Audita",
+          "en lo administrativo y financiero"
+        ],
+        [
+          "Controla el presupuesto",
+          "y apoya decisiones"
+        ]
+      ]
+    },
+    {
+      "tipo": "lista",
+      "titulo": "¿Dónde puedes trabajar?",
+      "items": [
+        [
+          "Sector privado",
+          "despachos, empresas y consultorías"
+        ],
+        [
+          "Sector público",
+          "gobiernos y entidades públicas"
+        ],
+        [
+          "Tu propio despacho",
+          "asesoría fiscal y contable"
+        ]
+      ]
+    },
+    {
+      "tipo": "precio",
+      "programa": "Contador Público y Auditor",
+      "normal": "$4,300 al mes",
+      "beca": "$1,400 al mes"
+    },
+    {
+      "tipo": "cierre",
+      "titulo": "La profesión que impulsa el crecimiento económico"
+    }
+  ],
+  "texto": "4 cosas que hace un contador público 📊\n\n1️⃣ Elabora estados financieros\n2️⃣ Hace planeación fiscal y cumple obligaciones fiscales\n3️⃣ Realiza auditoría administrativa y financiera\n4️⃣ Lleva el control presupuestal y apoya la toma de decisiones\n\nEstudia la Licenciatura en Contador Público y Auditor 100% en línea con UDEP Connect. Puedes trabajar en despachos, empresas, consultorías, el sector público o emprender tu propio despacho.\n\n✅ Terminas en 3 años, a tu ritmo\n✅ Validez oficial (RVOE ante la SEGE)\n\n💰 Costo normal: $4,300 al mes. Con Beca UDEP pagas solo $1,400 al mes y tu inscripción es GRATIS.\n\n📲 Pide informes por WhatsApp: 444 519 3359\n\n#UDEPConnect #Contaduria #ContadorPublico #LicenciaturaEnLinea #SanLuisPotosi #ValidezOficial"
+}
