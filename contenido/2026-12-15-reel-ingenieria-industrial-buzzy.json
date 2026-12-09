@@ -1,0 +1,100 @@
+{
+  "fecha": "2026-12-15T19:00:00",
+  "salida": "reels/2026-12-15-ingenieria-industrial-buzzy",
+  "voz": "/home/claude/buzzy/ind/voz.mp3",
+  "voz_inicio": 0.3,
+  "musica": "/home/claude/buzzy/ind/musica.mp3",
+  "musica_db": -17,
+  "banda": true,
+  "segmentos": [
+    {
+      "tipo": "clip",
+      "archivo": "/home/claude/buzzy/ind/clip1.mp4",
+      "dur": 5.5,
+      "textos": [
+        {
+          "t0": 0.2,
+          "t1": 3.6,
+          "texto": "¿Producir más, con menos?",
+          "estilo": "grande"
+        },
+        {
+          "t0": 3.7,
+          "t1": 5.5,
+          "texto": "Ingeniería Industrial",
+          "pastilla": "100% EN LÍNEA",
+          "sin_salida": true
+        }
+      ]
+    },
+    {
+      "tipo": "clip",
+      "archivo": "/home/claude/buzzy/ind/clip2.mp4",
+      "dur": 4.5,
+      "banda": false,
+      "textos": [
+        {
+          "t0": 0.0,
+          "t1": 4.5,
+          "texto": "Ingeniería Industrial",
+          "pastilla": "100% EN LÍNEA",
+          "sin_entrada": true,
+          "y": 520
+        }
+      ]
+    },
+    {
+      "tipo": "clip",
+      "archivo": "/home/claude/buzzy/ind/clip3.mp4",
+      "dur": 6.0,
+      "banda": false,
+      "textos": [
+        {
+          "t0": 0.0,
+          "t1": 3.3,
+          "texto": "Mejora procesos y calidad",
+          "y": 520
+        },
+        {
+          "t0": 3.4,
+          "t1": 6.0,
+          "texto": "A tu ritmo, en 3 años",
+          "pastilla": "RVOE ANTE LA SEGE",
+          "y": 520
+        }
+      ]
+    },
+    {
+      "tipo": "clip",
+      "archivo": "/home/claude/buzzy/ind/clip4.mp4",
+      "desde": 3.8,
+      "dur": 2.2,
+      "textos": [
+        {
+          "t0": 0.0,
+          "t1": 2.2,
+          "texto": "Costo normal: $4,300 al mes",
+          "sin_salida": true
+        }
+      ]
+    },
+    {
+      "tipo": "tarjeta",
+      "dur": 6.7,
+      "escena": {
+        "tipo": "precio",
+        "normal": "$4,300 al mes",
+        "beca": "$1,400 al mes"
+      }
+    },
+    {
+      "tipo": "tarjeta",
+      "dur": 4.6,
+      "escena": {
+        "tipo": "cierre",
+        "programas": "Ingeniería Industrial en línea\ncon RVOE ante la SEGE"
+      }
+    }
+  ],
+  "texto": "¿Te gusta mejorar procesos? ⚙️ Aprende a hacer que una empresa produzca más, con menos. Estudia la Licenciatura en Ingeniería Industrial 100% en línea con UDEP Connect.\n\nAprendes a:\n• Diseñar y mejorar sistemas productivos\n• Controlar la calidad con estadística\n• Optimizar la cadena de suministro\n• Aplicar manufactura esbelta para reducir costos\n\n¿Dónde puedes trabajar? Seguridad industrial, logística y distribución, gestión del talento humano y gestión administrativa.\n\n✅ Terminas en 3 años, a tu ritmo\n✅ Plataforma abierta 24/7, desde tu celular o computadora\n✅ Validez oficial (RVOE ante la SEGE)\n\n💰 Costo normal: $4,300 al mes. Con Beca UDEP pagas solo $1,400 al mes y tu inscripción es GRATIS.\n\n📲 Pide informes por WhatsApp: 444 519 3359\n\n#UDEPConnect #IngenieriaIndustrial #MejoraContinua #LicenciaturaEnLinea #SanLuisPotosi #ValidezOficial"
+}
