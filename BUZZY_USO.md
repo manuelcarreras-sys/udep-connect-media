@@ -7,5 +7,6 @@
 | 2026-12-08 | Reel Ing. Industrial (15 dic) — NO SE USÓ | 1 imagen Nano Banana 2 2k · 1 voz ElevenLabs Diana (~27 s) · 1 música music_v2 30 s · 5 videos Seedance 2.0 fast 720p FALLIDOS (invalid_parameter; el Reel se hizo con gen.py) |
 
 Nota 2026-12-08 (tarea Buzzy, 2a ejecución): la semana 9–16 dic ya estaba cubierta y el intento de Buzzy de esta semana ya se había hecho (videos fallidos por invalid_parameter, no por créditos). No se reintentó para no gastar créditos de nuevo; se preguntó a Juan si cambiar el modelo de video (p. ej. Kling 3.0 o Seedance 2.5) para la próxima semana.
+| 2026-12-09 | Reel Ing. Industrial (15 dic, reemplazo; reutiliza imagen, voz y música del 12-08) | 4 videos Seedance 2.0 fast 720p 6 s (1 de prueba + 3) · 1 reintento del clip 2 (salió logo de Apple en la laptop) |
 
-Reels con Buzzy: noviembre 1 · diciembre 1 (1 por semana; sin tope fijo, se avisa a Juan cuando Buzzy rechace por falta de créditos)
+Reels con Buzzy: noviembre 1 · diciembre 2 (1 por semana; sin tope fijo, se avisa a Juan cuando Buzzy rechace por falta de créditos)

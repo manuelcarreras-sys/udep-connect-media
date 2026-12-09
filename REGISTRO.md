@@ -43,7 +43,7 @@ Nota 2026-11-17: las publicaciones del 18 al 25 de noviembre se rehicieron con e
 | 2026-12-10 19:00 | Carrusel (5) | Lic. Contaduría | 4 cosas que hace un contador público | contenido/2026-12-10-carrusel-contaduria.json | 450371309 |
 | 2026-12-12 18:00 | Reel | Bachillerato | ¿Te piden la prepa para un mejor trabajo? | contenido/2026-12-12-reel-bachillerato-trabajo.json | 450371321 |
 | 2026-12-14 19:00 | Carrusel (5) | Maestría en Derecho Penal | Sistema penal acusatorio y juicios orales | contenido/2026-12-14-carrusel-maestria-penal.json | 450371331 |
-| 2026-12-15 19:00 | Reel | Lic. Ing. Industrial | ¿Te gusta mejorar procesos? (produce más, con menos) | contenido/2026-12-15-reel-ingenieria-industrial.json | 460224431 |
+| 2026-12-15 19:00 | Reel (Buzzy, Hecho con IA) | Lic. Ing. Industrial | ¿Te gusta mejorar procesos? (produce más, con menos) | contenido/2026-12-15-reel-ingenieria-industrial-buzzy.json | 461407843 |
 | 2026-12-16 19:00 | Carrusel (7) | General | Preguntas frecuentes 2 (inicio, 100% en línea, titulación, modalidades, costos) | contenido/2026-12-16-carrusel-preguntas-frecuentes-2.json | 460217611 |
 | 2026-12-17 19:00 | Reel | Lic. Trabajo Social | ¿Quieres ayudar a tu comunidad? | contenido/2026-12-17-reel-trabajo-social.json | 460217652 |
 | 2026-12-19 18:00 | Carrusel (5) | Lic. Administración | Emprende con bases: lo que aprendes | contenido/2026-12-19-carrusel-administracion.json | 460217666 |
@@ -54,5 +54,7 @@ Nota 2026-12-01: el Reel del 3 de diciembre se rehízo con Buzzy y se reemplazó
 Nota 2026-12-08: el carrusel del 2 dic y el del 5 dic salieron en Facebook, pero en Instagram quedaron con ERROR ("Instagram restricted activity on the account"). Los Reels y el carrusel del 8 dic sí salieron en ambas.
 
 Nota 2026-12-08: el Reel semanal con Buzzy (15 dic) no se pudo hacer: los clips de video de Seedance 2.0 fast fallaron con "invalid_parameter" (4 intentos + 1 reintento). Se hizo con tools/gen.py.
+
+Nota 2026-12-09: a petición de Juan se reintentó con Buzzy y funcionó (la imagen de referencia se pasó como JPG 1080x1920 desde buzzy_refs/ en GitHub en vez del PNG 2752 px de Buzzy). El Reel del 15 dic se reemplazó en Metricool con la versión Buzzy (misma fecha, hora y texto); por eso cambió su ID.
 
 **Conteo diciembre 2026: 15 de 20**

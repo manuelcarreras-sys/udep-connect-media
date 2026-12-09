@@ -26,7 +26,9 @@ Juan pidió: **1 vez por semana se crea contenido con Buzzy y se sube**. Ejemplo
    público del programa (adulto que trabaja, mamá/papá, docente, profesionista). Ropa azul marino y acentos naranjas en el
    ambiente. Pide siempre: "No text, no logos, no words anywhere" y equipos **sin marca** ("unbranded laptop/phone").
 3. **Clips**: `generate_video` modelo `dreamina-seedance-2-0-fast-260128`, `720p`, `9:16`, duración `6`, con la imagen de
-   referencia en `image_urls`. 3 escenas: (a) el problema/sueño, (b) estudiando en línea (celular/laptop, libreta — a Juan le
+   referencia en `image_urls`.
+   **IMPORTANTE (2026-12-09):** no pases directo el PNG 2K que devuelve Buzzy (2752 px): Seedance lo rechaza con
+   "invalid_parameter". Conviértelo a JPG 1080x1920, súbelo a `buzzy_refs/` y usa la URL raw con hash de commit. 3 escenas: (a) el problema/sueño, (b) estudiando en línea (celular/laptop, libreta — a Juan le
    gustan las escenas de estudio con libreta y celular, que duren más), (c) el logro. Si una escena debe durar más, genera una
    continuación usando el último cuadro del clip como imagen (publícalo en `buzzy_refs/` del repo y usa la URL raw con el hash
    del commit, no `main`, porque `main` tarda en actualizarse).
