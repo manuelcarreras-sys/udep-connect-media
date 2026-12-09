@@ -6,4 +6,6 @@
 | 2026-12-01 | Reel Bachillerato desde tu celular (3 dic, reemplazo) | 1 imagen Nano Banana 2 2k · 4 videos Seedance 2.0 fast 720p 6 s (sin reintentos) · 1 voz ElevenLabs Diana (~26 s) · 1 música music_v2 30 s |
 | 2026-12-08 | Reel Ing. Industrial (15 dic) — NO SE USÓ | 1 imagen Nano Banana 2 2k · 1 voz ElevenLabs Diana (~27 s) · 1 música music_v2 30 s · 5 videos Seedance 2.0 fast 720p FALLIDOS (invalid_parameter; el Reel se hizo con gen.py) |
 
+Nota 2026-12-08 (tarea Buzzy, 2a ejecución): la semana 9–16 dic ya estaba cubierta y el intento de Buzzy de esta semana ya se había hecho (videos fallidos por invalid_parameter, no por créditos). No se reintentó para no gastar créditos de nuevo; se preguntó a Juan si cambiar el modelo de video (p. ej. Kling 3.0 o Seedance 2.5) para la próxima semana.
+
 Reels con Buzzy: noviembre 1 · diciembre 1 (1 por semana; sin tope fijo, se avisa a Juan cuando Buzzy rechace por falta de créditos)
