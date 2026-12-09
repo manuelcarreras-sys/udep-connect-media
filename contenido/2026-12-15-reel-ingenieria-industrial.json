@@ -1,0 +1,60 @@
+{
+  "tipo": "reel",
+  "fecha": "2026-12-15T19:00:00",
+  "salida": "reels/2026-12-15-ingenieria-industrial",
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "dur": 3.0,
+      "lineas": [
+        "¿Te gusta",
+        "mejorar procesos?"
+      ],
+      "sub": "Produce más, con menos.",
+      "ilustracion": "panel"
+    },
+    {
+      "tipo": "pastilla",
+      "dur": 3.5,
+      "titulo": "Ingeniería",
+      "pastilla": "INDUSTRIAL",
+      "materias": [
+        "Manufactura Esbelta",
+        "Control Estadístico",
+        "Simulación"
+      ]
+    },
+    {
+      "tipo": "checks",
+      "dur": 4.0,
+      "titulo": "Aprendes a",
+      "items": [
+        [
+          "Mejorar la producción",
+          "diseño de sistemas productivos"
+        ],
+        [
+          "Controlar la calidad",
+          "con estadística"
+        ],
+        [
+          "Reducir costos",
+          "manufactura esbelta"
+        ]
+      ]
+    },
+    {
+      "tipo": "precio",
+      "dur": 4.0,
+      "titulo": "Licenciatura en línea",
+      "normal": "$4,300 al mes",
+      "beca": "$1,400 al mes"
+    },
+    {
+      "tipo": "cierre",
+      "dur": 4.5,
+      "programas": "Ingeniería Industrial en línea\ncon RVOE ante la SEGE"
+    }
+  ],
+  "texto": "¿Te gusta mejorar procesos? ⚙️ Aprende a hacer que una empresa produzca más, con menos. Estudia la Licenciatura en Ingeniería Industrial 100% en línea con UDEP Connect.\n\nAprendes a:\n• Diseñar y mejorar sistemas productivos\n• Controlar la calidad con estadística\n• Optimizar la cadena de suministro\n• Aplicar manufactura esbelta para reducir costos\n\n¿Dónde puedes trabajar? Seguridad industrial, logística y distribución, gestión del talento humano y gestión administrativa.\n\n✅ Terminas en 3 años, a tu ritmo\n✅ Plataforma abierta 24/7, desde tu celular o computadora\n✅ Validez oficial (RVOE ante la SEGE)\n\n💰 Costo normal: $4,300 al mes. Con Beca UDEP pagas solo $1,400 al mes y tu inscripción es GRATIS.\n\n📲 Pide informes por WhatsApp: 444 519 3359\n\n#UDEPConnect #IngenieriaIndustrial #MejoraContinua #LicenciaturaEnLinea #SanLuisPotosi #ValidezOficial"
+}
