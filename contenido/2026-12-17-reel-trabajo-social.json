@@ -1,0 +1,60 @@
+{
+  "tipo": "reel",
+  "fecha": "2026-12-17T19:00:00",
+  "salida": "reels/2026-12-17-trabajo-social",
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "dur": 3.0,
+      "lineas": [
+        "¿Quieres ayudar",
+        "a tu comunidad?"
+      ],
+      "sub": "Estudia Trabajo Social en línea.",
+      "ilustracion": "clase"
+    },
+    {
+      "tipo": "pastilla",
+      "dur": 3.5,
+      "titulo": "Licenciatura en",
+      "pastilla": "TRABAJO SOCIAL",
+      "materias": [
+        "Derechos Humanos",
+        "Bienestar Social",
+        "Salud Pública"
+      ]
+    },
+    {
+      "tipo": "checks",
+      "dur": 4.0,
+      "titulo": "¿Dónde trabajas?",
+      "items": [
+        [
+          "Salud física y mental",
+          "instituciones públicas y privadas"
+        ],
+        [
+          "Bienestar comunitario",
+          "programas y proyectos sociales"
+        ],
+        [
+          "Educación",
+          "y readaptación social"
+        ]
+      ]
+    },
+    {
+      "tipo": "precio",
+      "dur": 4.0,
+      "titulo": "Licenciatura en línea",
+      "normal": "$4,300 al mes",
+      "beca": "$1,400 al mes"
+    },
+    {
+      "tipo": "cierre",
+      "dur": 4.5,
+      "programas": "Trabajo Social en línea\ncon RVOE ante la SEGE"
+    }
+  ],
+  "texto": "¿Quieres ayudar a tu comunidad? 🤝 Estudia la Licenciatura en Trabajo Social 100% en línea con UDEP Connect.\n\nAprendes a hacer diagnóstico e intervención social, diseñar proyectos comunitarios, gestionar programas asistenciales y promover los derechos humanos.\n\n¿Dónde puedes trabajar? Instituciones de salud física y mental, instituciones educativas y de readaptación social, rehabilitación geriátrica y programas de bienestar comunitario.\n\n✅ Terminas en 3 años, a tu ritmo\n✅ Plataforma abierta 24/7, desde tu celular o computadora\n✅ Validez oficial (RVOE ante la SEGE)\n\n💰 Costo normal: $4,300 al mes. Con Beca UDEP pagas solo $1,400 al mes y tu inscripción es GRATIS.\n\n📲 Pide informes por WhatsApp: 444 519 3359\n\n#UDEPConnect #TrabajoSocial #LicenciaturaEnLinea #Comunidad #SanLuisPotosi #ValidezOficial"
+}

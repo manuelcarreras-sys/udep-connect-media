@@ -1,0 +1,109 @@
+{
+  "tipo": "carrusel",
+  "fecha": "2026-12-16T19:00:00",
+  "salida": "carruseles/2026-12-16-preguntas-frecuentes-2",
+  "slides": [
+    {
+      "tipo": "portada",
+      "etiqueta": "PREGUNTAS FRECUENTES",
+      "titulo": "Más dudas resueltas",
+      "sub": "Parte 2: inicio, titulación y modalidades"
+    },
+    {
+      "tipo": "lista",
+      "titulo": "¿Cuándo puedo empezar?",
+      "items": [
+        [
+          "Hay varios ingresos al año",
+          "pregúntanos por el próximo inicio"
+        ],
+        [
+          "Licenciatura",
+          "entrevista y evaluación de ingreso"
+        ],
+        [
+          "Inscripción GRATIS",
+          "con Beca UDEP"
+        ]
+      ]
+    },
+    {
+      "tipo": "lista",
+      "titulo": "¿De verdad es 100% en línea?",
+      "items": [
+        [
+          "Sí, todo en la plataforma",
+          "Moodle, abierta 24/7"
+        ],
+        [
+          "Sin sesiones presenciales",
+          "obligatorias"
+        ],
+        [
+          "Celular o computadora",
+          "tú eliges"
+        ]
+      ]
+    },
+    {
+      "tipo": "lista",
+      "titulo": "¿Cómo me titulo de la maestría?",
+      "items": [
+        [
+          "Por tesis",
+          ""
+        ],
+        [
+          "Por proyecto de innovación",
+          ""
+        ],
+        [
+          "Por examen final",
+          ""
+        ]
+      ]
+    },
+    {
+      "tipo": "lista",
+      "titulo": "¿Puedo cambiar de modalidad?",
+      "items": [
+        [
+          "Sí, en licenciatura",
+          "Escolarizada, Ejecutiva o En Línea"
+        ],
+        [
+          "Sí, en bachillerato",
+          "Escolarizado, Sabatino, Dominical o En Línea"
+        ],
+        [
+          "Siempre con validez oficial",
+          "RVOE ante la SEGE"
+        ]
+      ]
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Costo normal y con Beca UDEP",
+      "items": [
+        [
+          "Bachillerato: $1,300 al mes",
+          "costo normal $2,370 al mes"
+        ],
+        [
+          "Licenciatura: $1,400 al mes",
+          "costo normal $4,300 al mes"
+        ],
+        [
+          "Maestría: $2,120 al mes",
+          "costo normal $4,320 al mes"
+        ]
+      ],
+      "ilustracion": false
+    },
+    {
+      "tipo": "cierre",
+      "titulo": "¿Tienes otra duda? Escríbenos"
+    }
+  ],
+  "texto": "Más preguntas frecuentes sobre UDEP Connect 🙋 (parte 2)\n\n❓ ¿Cuándo puedo empezar?\nHay varios ingresos al año. Escríbenos y te decimos cuándo es el próximo inicio.\n\n❓ ¿De verdad es 100% en línea?\nSí. Todo se hace en la plataforma Moodle, abierta 24/7, sin sesiones presenciales obligatorias. Desde tu celular o computadora.\n\n❓ ¿Cómo me titulo de la maestría?\nPor tesis, proyecto de innovación o examen final.\n\n❓ ¿Puedo cambiar de modalidad?\nSí. En licenciatura: Escolarizada, Ejecutiva o En Línea. En bachillerato: Escolarizado, Sabatino, Dominical o En Línea. Todos con validez oficial (RVOE ante la SEGE).\n\n💰 Costo normal → con Beca UDEP:\n• Bachillerato: $2,370 → $1,300 al mes\n• Licenciatura: $4,300 → $1,400 al mes\n• Maestría: $4,320 → $2,120 al mes\nInscripción GRATIS.\n\n📲 Pide informes por WhatsApp: 444 519 3359\n\n#UDEPConnect #PreguntasFrecuentes #EstudiaEnLinea #SanLuisPotosi #ValidezOficial #EducacionEnLinea"
+}

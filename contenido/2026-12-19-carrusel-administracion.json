@@ -1,0 +1,68 @@
+{
+  "tipo": "carrusel",
+  "fecha": "2026-12-19T18:00:00",
+  "salida": "carruseles/2026-12-19-administracion",
+  "slides": [
+    {
+      "tipo": "portada",
+      "etiqueta": "ADMINISTRACIÓN",
+      "titulo": "Emprende con bases",
+      "sub": "Licenciatura 100% en línea · 3 años"
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Lo que aprendes",
+      "items": [
+        [
+          "Planeación estratégica",
+          "de empresas"
+        ],
+        [
+          "Gestión de recursos",
+          "humanos, financieros y materiales"
+        ],
+        [
+          "Análisis de mercados",
+          "y oportunidades de negocio"
+        ],
+        [
+          "Emprendimiento",
+          "y desarrollo de proyectos"
+        ]
+      ]
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Materias para tu negocio",
+      "items": [
+        [
+          "Finanzas",
+          "y financiamiento e inversión"
+        ],
+        [
+          "Costos",
+          "y contabilidad"
+        ],
+        [
+          "Derecho Mercantil",
+          "y Derecho Fiscal"
+        ],
+        [
+          "Evaluación de proyectos",
+          "de inversión"
+        ]
+      ]
+    },
+    {
+      "tipo": "precio",
+      "programa": "Administración de Empresas",
+      "normal": "$4,300 al mes",
+      "beca": "$1,400 al mes"
+    },
+    {
+      "tipo": "cierre",
+      "titulo": "Tu negocio, con bases sólidas"
+    }
+  ],
+  "texto": "¿Quieres emprender, pero con bases? 🚀 Estudia la Licenciatura en Administración de Empresas 100% en línea con UDEP Connect.\n\nLo que aprendes:\n• Planeación estratégica de empresas\n• Gestión de recursos humanos, financieros y materiales\n• Análisis de mercados y oportunidades de negocio\n• Emprendimiento y desarrollo de proyectos\n\nMaterias como Finanzas, Costos, Contabilidad, Derecho Mercantil, Derecho Fiscal y Evaluación de Proyectos de Inversión.\n\n¿Dónde puedes trabajar? Tu propio negocio, empresas privadas, gobierno, consultoría y comercio internacional.\n\n✅ Terminas en 3 años, a tu ritmo\n✅ Validez oficial (RVOE ante la SEGE)\n\n💰 Costo normal: $4,300 al mes. Con Beca UDEP pagas solo $1,400 al mes y tu inscripción es GRATIS.\n\n📲 Pide informes por WhatsApp: 444 519 3359\n\n#UDEPConnect #Administracion #Emprendimiento #LicenciaturaEnLinea #SanLuisPotosi #ValidezOficial"
+}

@@ -1,0 +1,60 @@
+{
+  "tipo": "reel",
+  "fecha": "2026-12-21T19:00:00",
+  "salida": "reels/2026-12-21-maestria-derecho-laboral",
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "dur": 3.0,
+      "lineas": [
+        "Domina la",
+        "reforma laboral"
+      ],
+      "sub": "Maestría 100% en línea.",
+      "ilustracion": "clase"
+    },
+    {
+      "tipo": "pastilla",
+      "dur": 3.5,
+      "titulo": "Maestría en",
+      "pastilla": "DERECHO LABORAL",
+      "materias": [
+        "Derecho Procesal Laboral",
+        "Amparo Laboral",
+        "Argumentación y Juicio Oral"
+      ]
+    },
+    {
+      "tipo": "checks",
+      "dur": 4.0,
+      "titulo": "¿Dónde creces?",
+      "items": [
+        [
+          "Tribunales laborales",
+          "conciliación y juzgados"
+        ],
+        [
+          "Áreas legales de empresas",
+          "departamentos jurídicos y RH"
+        ],
+        [
+          "Sindicatos y despachos",
+          "asesoría y litigación"
+        ]
+      ]
+    },
+    {
+      "tipo": "precio",
+      "dur": 4.0,
+      "titulo": "Maestría en línea",
+      "normal": "$4,320 al mes",
+      "beca": "$2,120 al mes"
+    },
+    {
+      "tipo": "cierre",
+      "dur": 4.5,
+      "programas": "Maestría en Derecho Laboral\ncon RVOE ante la SEGE"
+    }
+  ],
+  "texto": "¿Eres abogado? Domina la reforma laboral y el nuevo modelo de justicia del trabajo ⚖️ con la Maestría en Derecho Laboral 100% en línea de UDEP Connect.\n\nLo que vas a dominar:\n• Relaciones individuales y colectivas del trabajo\n• Negociación colectiva y resolución de conflictos laborales\n• Derecho procesal laboral y amparo laboral\n• Litigación especializada y argumentación jurídica\n\n¿Dónde puedes crecer? Tribunales laborales y centros de conciliación, áreas legales y de RH de empresas, sindicatos y despachos laborales.\n\n🎓 Titúlate por tesis, proyecto de innovación o examen final\n✅ 2 años, validez oficial (RVOE ante la SEGE)\n📌 Requisito: título de licenciatura\n\n💰 Costo normal: $4,320 al mes. Con Beca UDEP pagas solo $2,120 al mes y tu inscripción es GRATIS.\n\n📲 Pide informes por WhatsApp: 444 519 3359\n\n#UDEPConnect #MaestriaEnDerecho #DerechoLaboral #ReformaLaboral #MaestriaEnLinea #SanLuisPotosi"
+}
