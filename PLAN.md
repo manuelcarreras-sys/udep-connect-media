@@ -43,11 +43,11 @@ Límite: 20 publicaciones. Sin repetir ganchos de noviembre.
 | 8 | Jue 10 dic 19:00 | Carrusel | Lic. Contaduría | 4 cosas que hace un contador público | ✅ |
 | 9 | Sáb 12 dic 18:00 | Reel | Bachillerato | ¿Te piden la prepa para un mejor trabajo? | ✅ |
 | 10 | Lun 14 dic 19:00 | Carrusel | Maestría en Derecho Penal | Sistema penal acusatorio y juicios orales | ✅ |
-| 11 | Mar 15 dic 19:00 | Reel | Lic. Ing. Industrial | ¿Te gusta mejorar procesos? | ⏳ |
-| 12 | Mié 16 dic 19:00 | Carrusel | General | Preguntas frecuentes 2 (titulación, ingresos al año, cambio de modalidad) | ⏳ |
-| 13 | Jue 17 dic 19:00 | Reel | Lic. Trabajo Social | Ayuda a tu comunidad | ⏳ |
-| 14 | Sáb 19 dic 18:00 | Carrusel | Lic. Administración | Emprende con bases: lo que aprendes | ⏳ |
-| 15 | Lun 21 dic 19:00 | Reel | Maestría en Derecho Laboral | Domina la reforma laboral | ⏳ |
+| 11 | Mar 15 dic 19:00 | Reel | Lic. Ing. Industrial | ¿Te gusta mejorar procesos? | ✅ |
+| 12 | Mié 16 dic 19:00 | Carrusel | General | Preguntas frecuentes 2 (titulación, ingresos al año, cambio de modalidad) | ✅ |
+| 13 | Jue 17 dic 19:00 | Reel | Lic. Trabajo Social | Ayuda a tu comunidad | ✅ |
+| 14 | Sáb 19 dic 18:00 | Carrusel | Lic. Administración | Emprende con bases: lo que aprendes | ✅ |
+| 15 | Lun 21 dic 19:00 | Reel | Maestría en Derecho Laboral | Domina la reforma laboral | ✅ |
 | 16 | Mar 22 dic 19:00 | Carrusel | Lic. Pedagogía | Qué dominas y dónde trabajas | ⏳ |
 | 17 | Sáb 26 dic 18:00 | Reel | Lic. Centros de Salud | Gestiona la calidad en salud | ⏳ |
 | 18 | Lun 28 dic 19:00 | Carrusel | Bachillerato | 3 razones para terminar la prepa en 2027 | ⏳ |
