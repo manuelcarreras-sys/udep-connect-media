@@ -64,4 +64,6 @@ Nota 2026-12-09: a petición de Juan se reintentó con Buzzy y funcionó (la ima
 
 Nota 2026-12-15: revisión semanal: del 7 al 15 dic todas quedaron PUBLICADAS en Instagram y Facebook; las del 16 al 21 dic tienen la hora correcta.
 
+Nota 2026-12-15 (tarea Buzzy): revisión en Metricool: del 7 al 15 dic todas PUBLICADAS en Instagram y Facebook; del 16 al 30 dic con la hora correcta y sin duplicados. No se reemplazó el Reel del 17 dic con Buzzy porque el conector de Buzzy estaba desconectado (hay que reconectarlo); se queda con el diseño normal.
+
 **Conteo diciembre 2026: 20 de 20 (mes completo)**

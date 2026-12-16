@@ -10,3 +10,5 @@ Nota 2026-12-08 (tarea Buzzy, 2a ejecución): la semana 9–16 dic ya estaba cub
 | 2026-12-09 | Reel Ing. Industrial (15 dic, reemplazo; reutiliza imagen, voz y música del 12-08) | 4 videos Seedance 2.0 fast 720p 6 s (1 de prueba + 3) · 1 reintento del clip 2 (salió logo de Apple en la laptop) |
 
 Reels con Buzzy: noviembre 1 · diciembre 2 (1 por semana; sin tope fijo, se avisa a Juan cuando Buzzy rechace por falta de créditos)
+
+Nota 2026-12-15: no se generó nada con Buzzy (0 créditos usados): el conector de Buzzy estaba desconectado y necesita reconectarse. El Reel del 17 dic (Trabajo Social) sigue con el diseño normal.
