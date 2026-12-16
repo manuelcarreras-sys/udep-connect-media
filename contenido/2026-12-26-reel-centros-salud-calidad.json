@@ -1,0 +1,59 @@
+{
+  "tipo": "reel",
+  "fecha": "2026-12-26T18:00:00",
+  "salida": "reels/2026-12-26-centros-salud-calidad",
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "dur": 3.0,
+      "lineas": [
+        "Gestiona la",
+        "calidad en salud"
+      ],
+      "sub": "Licenciatura 100% en línea.",
+      "ilustracion": "panel"
+    },
+    {
+      "tipo": "pastilla",
+      "dur": 3.5,
+      "titulo": "Administración de",
+      "pastilla": "CENTROS DE SALUD",
+      "materias": [
+        "Calidad en Sistemas de Salud",
+        "Planeación Estratégica",
+        "Salud Pública"
+      ]
+    },
+    {
+      "tipo": "checks",
+      "dur": 4.0,
+      "titulo": "Lo que vas a dominar",
+      "items": [
+        [
+          "Calidad y mejora continua",
+          "en servicios de salud"
+        ],
+        [
+          "Cumplimiento normativo",
+          "sanitario"
+        ],
+        [
+          "Liderazgo",
+          "de equipos médicos"
+        ]
+      ]
+    },
+    {
+      "tipo": "precio",
+      "dur": 4.0,
+      "normal": "$4,300 al mes",
+      "beca": "$1,400 al mes"
+    },
+    {
+      "tipo": "cierre",
+      "dur": 4.5,
+      "programas": "Administración de Centros\nde Salud con RVOE"
+    }
+  ],
+  "texto": "La salud también se gestiona 🏥 Aprende a mejorar la calidad de los servicios de salud con la Licenciatura en Administración de Centros de Salud 100% en línea de UDEP Connect.\n\nLo que vas a dominar:\n• Calidad y mejora continua\n• Cumplimiento normativo sanitario\n• Liderazgo de equipos médicos\n• Planeación estratégica del sector salud\n\nMaterias como Calidad en los Sistemas de Salud, Salud Pública y Epidemiología, y Planeación Estratégica de los Sistemas de Salud.\n\n¿Dónde puedes trabajar? Hospitales y clínicas, centros de salud públicos y privados, organismos de salud y programas de salud comunitaria.\n\n✅ Terminas en 3 años, a tu ritmo\n✅ Plataforma abierta 24/7, desde tu celular o computadora\n✅ Validez oficial (RVOE ante la SEGE)\n\n💰 Costo normal: $4,300 al mes. Con Beca UDEP pagas solo $1,400 al mes y tu inscripción es GRATIS.\n\n📲 Pide informes por WhatsApp: 444 519 3359\n\n#UDEPConnect #CentrosDeSalud #CalidadEnSalud #LicenciaturaEnLinea #SanLuisPotosi #ValidezOficial"
+}

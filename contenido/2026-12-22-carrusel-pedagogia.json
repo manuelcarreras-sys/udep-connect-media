@@ -1,0 +1,68 @@
+{
+  "tipo": "carrusel",
+  "fecha": "2026-12-22T19:00:00",
+  "salida": "carruseles/2026-12-22-pedagogia",
+  "slides": [
+    {
+      "tipo": "portada",
+      "etiqueta": "PEDAGOGÍA",
+      "titulo": "Qué dominas y dónde trabajas",
+      "sub": "Licenciatura 100% en línea · 3 años"
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Lo que vas a dominar",
+      "items": [
+        [
+          "Diseño curricular",
+          "para prepa y universidad"
+        ],
+        [
+          "Docencia",
+          "con metodologías activas"
+        ],
+        [
+          "Orientación vocacional",
+          "y tutoría"
+        ],
+        [
+          "Investigación educativa",
+          "y evaluación de programas"
+        ]
+      ]
+    },
+    {
+      "tipo": "lista",
+      "titulo": "¿Dónde puedes trabajar?",
+      "items": [
+        [
+          "Instituciones educativas",
+          "escuelas y centros educativos"
+        ],
+        [
+          "Empresas",
+          "capacitación y desarrollo de talento"
+        ],
+        [
+          "Fundaciones y ONG",
+          "labor educativa y social"
+        ],
+        [
+          "Educación a distancia",
+          "y consultorías"
+        ]
+      ]
+    },
+    {
+      "tipo": "precio",
+      "programa": "Pedagogía",
+      "normal": "$4,300 al mes",
+      "beca": "$1,400 al mes"
+    },
+    {
+      "tipo": "cierre",
+      "titulo": "Transforma vidas desde la educación"
+    }
+  ],
+  "texto": "¿Qué vas a dominar si estudias Pedagogía? 📚 Conoce la Licenciatura en Pedagogía en Educación Media Superior y Superior 100% en línea con UDEP Connect.\n\nLo que vas a dominar:\n• Diseño curricular para prepa y universidad\n• Docencia con metodologías activas\n• Orientación vocacional y tutoría\n• Investigación educativa y evaluación de programas\n• Administración de instituciones educativas\n\n¿Dónde puedes trabajar? Instituciones educativas, áreas de capacitación en empresas públicas o privadas, fundaciones y ONG, consultorías, educación a distancia y museos interactivos.\n\n✅ Terminas en 3 años, a tu ritmo\n✅ Validez oficial (RVOE ante la SEGE)\n\n💰 Costo normal: $4,300 al mes. Con Beca UDEP pagas solo $1,400 al mes y tu inscripción es GRATIS.\n\n📲 Pide informes por WhatsApp: 444 519 3359\n\n#UDEPConnect #Pedagogia #Educacion #LicenciaturaEnLinea #SanLuisPotosi #ValidezOficial"
+}

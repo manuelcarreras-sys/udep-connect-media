@@ -1,0 +1,66 @@
+{
+  "tipo": "carrusel",
+  "fecha": "2026-12-28T19:00:00",
+  "salida": "carruseles/2026-12-28-bachillerato-razones-2027",
+  "slides": [
+    {
+      "tipo": "portada",
+      "etiqueta": "PREPA EN LÍNEA",
+      "titulo": "3 razones para terminar la prepa en 2027",
+      "sub": "Bachillerato 100% en línea · 2 años"
+    },
+    {
+      "tipo": "lista",
+      "titulo": "1. Mejores oportunidades",
+      "items": [
+        [
+          "Certificado oficial",
+          "con RVOE ante la SEGE"
+        ],
+        [
+          "Accede a mejores empleos",
+          "con tu bachillerato terminado"
+        ]
+      ]
+    },
+    {
+      "tipo": "lista",
+      "titulo": "2. Puedes seguir estudiando",
+      "items": [
+        [
+          "Acceso a la universidad",
+          "continúa con una licenciatura"
+        ],
+        [
+          "Habilidades digitales",
+          "que usas en la escuela y el trabajo"
+        ]
+      ]
+    },
+    {
+      "tipo": "lista",
+      "titulo": "3. Se acomoda a tu vida",
+      "items": [
+        [
+          "Sin traslados",
+          "estudias desde tu celular"
+        ],
+        [
+          "Sin horarios fijos",
+          "plataforma abierta 24/7"
+        ]
+      ]
+    },
+    {
+      "tipo": "precio",
+      "programa": "Bachillerato en línea",
+      "normal": "$2,370 al mes",
+      "beca": "$1,300 al mes"
+    },
+    {
+      "tipo": "cierre",
+      "titulo": "Que 2027 sea el año en que terminas tu prepa"
+    }
+  ],
+  "texto": "3 razones para terminar la prepa en 2027 🎓\n\n1️⃣ Mejores oportunidades: obtienes tu certificado oficial y accedes a mejores empleos.\n2️⃣ Puedes seguir estudiando: con tu bachillerato terminado tienes acceso a la universidad.\n3️⃣ Se acomoda a tu vida: estudias desde tu celular o computadora, sin traslados y sin horarios fijos, en una plataforma abierta 24/7.\n\nTermina el Bachillerato 100% en línea con UDEP Connect.\n\n✅ Terminas en 2 años\n✅ Validez oficial (RVOE ante la SEGE)\n📄 Requisito: certificado de secundaria\n\n💰 Costo normal: $2,370 al mes. Con Beca UDEP pagas solo $1,300 al mes y tu inscripción es GRATIS.\n\n📲 Pide informes por WhatsApp: 444 519 3359\n\n#UDEPConnect #PrepaEnLinea #BachilleratoEnLinea #TerminaTuPrepa #SanLuisPotosi #ValidezOficial"
+}
