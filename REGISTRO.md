@@ -48,6 +48,11 @@ Nota 2026-11-17: las publicaciones del 18 al 25 de noviembre se rehicieron con e
 | 2026-12-17 19:00 | Reel | Lic. Trabajo Social | ¿Quieres ayudar a tu comunidad? | contenido/2026-12-17-reel-trabajo-social.json | 460217652 |
 | 2026-12-19 18:00 | Carrusel (5) | Lic. Administración | Emprende con bases: lo que aprendes | contenido/2026-12-19-carrusel-administracion.json | 460217666 |
 | 2026-12-21 19:00 | Reel | Maestría en Derecho Laboral | Domina la reforma laboral | contenido/2026-12-21-reel-maestria-derecho-laboral.json | 460217684 |
+| 2026-12-22 19:00 | Carrusel (5) | Lic. Pedagogía | Qué dominas y dónde trabajas | contenido/2026-12-22-carrusel-pedagogia.json | 470480472 |
+| 2026-12-26 18:00 | Reel | Lic. Centros de Salud | Gestiona la calidad en salud | contenido/2026-12-26-reel-centros-salud-calidad.json | 470480485 |
+| 2026-12-28 19:00 | Carrusel (6) | Bachillerato | 3 razones para terminar la prepa en 2027 | contenido/2026-12-28-carrusel-bachillerato-razones-2027.json | 470480500 |
+| 2026-12-29 19:00 | Carrusel (5) | Lic. Mercadotecnia Internacional | Marketing digital y comercio internacional: dónde trabajas | contenido/2026-12-29-carrusel-mercadotecnia.json | 470480520 |
+| 2026-12-30 19:00 | Reel | General | ¿Cuándo puedo empezar? Varios ingresos al año, reserva tu lugar en 2027 | contenido/2026-12-30-reel-inicia-2027.json | 470480530 |
 
 Nota 2026-12-01: el Reel del 3 de diciembre se rehízo con Buzzy y se reemplazó en Metricool (misma fecha, hora y texto); por eso cambió su ID.
 
@@ -57,4 +62,6 @@ Nota 2026-12-08: el Reel semanal con Buzzy (15 dic) no se pudo hacer: los clips 
 
 Nota 2026-12-09: a petición de Juan se reintentó con Buzzy y funcionó (la imagen de referencia se pasó como JPG 1080x1920 desde buzzy_refs/ en GitHub en vez del PNG 2752 px de Buzzy). El Reel del 15 dic se reemplazó en Metricool con la versión Buzzy (misma fecha, hora y texto); por eso cambió su ID.
 
-**Conteo diciembre 2026: 15 de 20**
+Nota 2026-12-15: revisión semanal: del 7 al 15 dic todas quedaron PUBLICADAS en Instagram y Facebook; las del 16 al 21 dic tienen la hora correcta.
+
+**Conteo diciembre 2026: 20 de 20 (mes completo)**

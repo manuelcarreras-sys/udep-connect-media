@@ -48,8 +48,8 @@ Límite: 20 publicaciones. Sin repetir ganchos de noviembre.
 | 13 | Jue 17 dic 19:00 | Reel | Lic. Trabajo Social | Ayuda a tu comunidad | ✅ |
 | 14 | Sáb 19 dic 18:00 | Carrusel | Lic. Administración | Emprende con bases: lo que aprendes | ✅ |
 | 15 | Lun 21 dic 19:00 | Reel | Maestría en Derecho Laboral | Domina la reforma laboral | ✅ |
-| 16 | Mar 22 dic 19:00 | Carrusel | Lic. Pedagogía | Qué dominas y dónde trabajas | ⏳ |
-| 17 | Sáb 26 dic 18:00 | Reel | Lic. Centros de Salud | Gestiona la calidad en salud | ⏳ |
-| 18 | Lun 28 dic 19:00 | Carrusel | Bachillerato | 3 razones para terminar la prepa en 2027 | ⏳ |
-| 19 | Mar 29 dic 19:00 | Carrusel | Lic. Mercadotecnia Internacional | Marketing digital y comercio internacional: dónde trabajas | ⏳ |
-| 20 | Mié 30 dic 19:00 | Reel | General | Inicia 2027 estudiando: varios ingresos al año, aparta tu lugar | ⏳ |
+| 16 | Mar 22 dic 19:00 | Carrusel | Lic. Pedagogía | Qué dominas y dónde trabajas | ✅ |
+| 17 | Sáb 26 dic 18:00 | Reel | Lic. Centros de Salud | Gestiona la calidad en salud | ✅ |
+| 18 | Lun 28 dic 19:00 | Carrusel | Bachillerato | 3 razones para terminar la prepa en 2027 | ✅ |
+| 19 | Mar 29 dic 19:00 | Carrusel | Lic. Mercadotecnia Internacional | Marketing digital y comercio internacional: dónde trabajas | ✅ |
+| 20 | Mié 30 dic 19:00 | Reel | General | Inicia 2027 estudiando: varios ingresos al año, aparta tu lugar | ✅ |
