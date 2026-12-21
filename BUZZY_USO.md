@@ -12,3 +12,6 @@ Nota 2026-12-08 (tarea Buzzy, 2a ejecución): la semana 9–16 dic ya estaba cub
 Reels con Buzzy: noviembre 1 · diciembre 2 (1 por semana; sin tope fijo, se avisa a Juan cuando Buzzy rechace por falta de créditos)
 
 Nota 2026-12-15: no se generó nada con Buzzy (0 créditos usados): el conector de Buzzy estaba desconectado y necesita reconectarse. El Reel del 17 dic (Trabajo Social) sigue con el diseño normal.
+| 2026-12-21 | Reel Centros de Salud (26 dic, reemplazo) | 1 imagen Nano Banana 2 2k · 5 videos Seedance 2.0 fast 720p 6 s (4 + 1 reintento del clip 3: salió logo de Apple en la laptop) · 1 voz ElevenLabs Diana (~29 s) · 1 música music_v2 30 s |
+
+Reels con Buzzy: noviembre 1 · diciembre 3
