@@ -1,0 +1,103 @@
+{
+  "fecha": "2026-12-26T18:00:00",
+  "salida": "reels/2026-12-26-centros-salud-calidad-buzzy",
+  "voz": "/home/claude/buzzy/salud/voz.mp3",
+  "voz_inicio": 0.3,
+  "musica": "/home/claude/buzzy/salud/musica.mp3",
+  "musica_db": -17,
+  "banda": true,
+  "segmentos": [
+    {
+      "tipo": "clip",
+      "archivo": "/home/claude/buzzy/salud/clip1.mp4",
+      "dur": 5.2,
+      "textos": [
+        {
+          "t0": 0.2,
+          "t1": 4.1,
+          "texto": "¿Mejorar la calidad de una clínica?",
+          "estilo": "grande"
+        },
+        {
+          "t0": 4.2,
+          "t1": 5.2,
+          "texto": "Administración de\nCentros de Salud",
+          "pastilla": "100% EN LÍNEA",
+          "sin_salida": true
+        }
+      ]
+    },
+    {
+      "tipo": "clip",
+      "archivo": "/home/claude/buzzy/salud/clip2.mp4",
+      "dur": 6.0,
+      "banda": false,
+      "textos": [
+        {
+          "t0": 0.0,
+          "t1": 3.0,
+          "texto": "Administración de\nCentros de Salud",
+          "pastilla": "100% EN LÍNEA",
+          "sin_entrada": true,
+          "y": 520
+        },
+        {
+          "t0": 3.1,
+          "t1": 6.0,
+          "texto": "A tu ritmo, desde tu celular",
+          "y": 520
+        }
+      ]
+    },
+    {
+      "tipo": "clip",
+      "archivo": "/home/claude/buzzy/salud/clip3.mp4",
+      "dur": 6.0,
+      "textos": [
+        {
+          "t0": 0.6,
+          "t1": 3.4,
+          "texto": "Calidad y mejora continua"
+        },
+        {
+          "t0": 3.5,
+          "t1": 6.0,
+          "texto": "Liderazgo de equipos médicos",
+          "pastilla": "RVOE ANTE LA SEGE"
+        }
+      ]
+    },
+    {
+      "tipo": "clip",
+      "archivo": "/home/claude/buzzy/salud/clip4.mp4",
+      "desde": 3.0,
+      "dur": 3.0,
+      "textos": [
+        {
+          "t0": 0.9,
+          "t1": 3.0,
+          "texto": "Costo normal: $4,300 al mes",
+          "sin_salida": true
+        }
+      ]
+    },
+    {
+      "tipo": "tarjeta",
+      "dur": 6.8,
+      "escena": {
+        "tipo": "precio",
+        "normal": "$4,300 al mes",
+        "beca": "$1,400 al mes"
+      }
+    },
+    {
+      "tipo": "tarjeta",
+      "dur": 4.4,
+      "escena": {
+        "tipo": "cierre",
+        "programas": "Administración de Centros\nde Salud con RVOE"
+      }
+    }
+  ],
+  "texto": "La salud también se gestiona 🏥 Aprende a mejorar la calidad de los servicios de salud con la Licenciatura en Administración de Centros de Salud 100% en línea de UDEP Connect.\n\nLo que vas a dominar:\n• Calidad y mejora continua\n• Cumplimiento normativo sanitario\n• Liderazgo de equipos médicos\n• Planeación estratégica del sector salud\n\nMaterias como Calidad en los Sistemas de Salud, Salud Pública y Epidemiología, y Planeación Estratégica de los Sistemas de Salud.\n\n¿Dónde puedes trabajar? Hospitales y clínicas, centros de salud públicos y privados, organismos de salud y programas de salud comunitaria.\n\n✅ Terminas en 3 años, a tu ritmo\n✅ Plataforma abierta 24/7, desde tu celular o computadora\n✅ Validez oficial (RVOE ante la SEGE)\n\n💰 Costo normal: $4,300 al mes. Con Beca UDEP pagas solo $1,400 al mes y tu inscripción es GRATIS.\n\n📲 Pide informes por WhatsApp: 444 519 3359\n\n#UDEPConnect #CentrosDeSalud #CalidadEnSalud #LicenciaturaEnLinea #SanLuisPotosi #ValidezOficial"
+}

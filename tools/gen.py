@@ -74,7 +74,8 @@ def wrap(d, txt, font, maxw):
     return out
 
 def fit(d, txt, path, size, maxw, minsize=30):
-    while size > minsize and d.textlength(txt, font=F(path, size)) > maxw:
+    # con saltos de línea manuales se mide la línea más larga
+    while size > minsize and max(d.textlength(ln, font=F(path, size)) for ln in txt.split("\n")) > maxw:
         size -= 2
     return F(path, size)
 
