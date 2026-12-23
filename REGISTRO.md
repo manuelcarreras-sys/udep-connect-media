@@ -52,7 +52,7 @@ Nota 2026-11-17: las publicaciones del 18 al 25 de noviembre se rehicieron con e
 | 2026-12-26 18:00 | Reel (Buzzy, Hecho con IA) | Lic. Centros de Salud | Gestiona la calidad en salud | contenido/2026-12-26-reel-centros-salud-calidad-buzzy.json | 479320115 |
 | 2026-12-28 19:00 | Carrusel (6) | Bachillerato | 3 razones para terminar la prepa en 2027 | contenido/2026-12-28-carrusel-bachillerato-razones-2027.json | 470480500 |
 | 2026-12-29 19:00 | Carrusel (5) | Lic. Mercadotecnia Internacional | Marketing digital y comercio internacional: dónde trabajas | contenido/2026-12-29-carrusel-mercadotecnia.json | 470480520 |
-| 2026-12-30 19:00 | Reel | General | ¿Cuándo puedo empezar? Varios ingresos al año, reserva tu lugar en 2027 | contenido/2026-12-30-reel-inicia-2027.json | 470480530 |
+| 2026-12-30 19:00 | Reel (Buzzy, Hecho con IA) | General | ¿Cuándo puedo empezar? Varios ingresos al año, reserva tu lugar en 2027 | contenido/2026-12-30-reel-inicia-2027-buzzy.json | 481685682 |
 
 Nota 2026-12-01: el Reel del 3 de diciembre se rehízo con Buzzy y se reemplazó en Metricool (misma fecha, hora y texto); por eso cambió su ID.
 
@@ -71,6 +71,8 @@ Nota 2026-12-21: a petición de Juan, con Buzzy ya reconectado, el Reel del 26 d
 **Conteo diciembre 2026: 20 de 20 (mes completo)**
 
 Nota 2026-12-22: revisión semanal: del 14 al 22 dic todas PUBLICADAS en Instagram y Facebook (7 de 7); las del 26 al 30 dic tienen la hora correcta. Se planeó enero 2027 en PLAN.md.
+
+Nota 2026-12-22 (tarea Buzzy): revisión en Metricool sin duplicados y con horas correctas (26 dic al 7 ene). El Reel del 30 dic se rehízo con Buzzy y se reemplazó en Metricool (misma fecha, hora y texto; isAiGenerated true); por eso cambió su ID (antes 470480530).
 
 ## Enero 2027
 
