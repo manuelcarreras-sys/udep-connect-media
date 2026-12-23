@@ -1,0 +1,109 @@
+{
+  "fecha": "2026-12-30T19:00:00",
+  "salida": "reels/2026-12-30-inicia-2027-buzzy",
+  "voz": "/home/claude/buzzy/inicio/voz2.mp3",
+  "voz_inicio": 0.3,
+  "musica": "/home/claude/buzzy/inicio/musica.mp3",
+  "musica_db": -17,
+  "banda": true,
+  "segmentos": [
+    {
+      "tipo": "clip",
+      "archivo": "/home/claude/buzzy/inicio/clip1.mp4",
+      "dur": 5.0,
+      "textos": [
+        {
+          "t0": 0.2,
+          "t1": 2.0,
+          "texto": "¿Cuándo puedo empezar?",
+          "estilo": "grande"
+        },
+        {
+          "t0": 2.1,
+          "t1": 5.0,
+          "texto": "Hay varios ingresos al año"
+        }
+      ]
+    },
+    {
+      "tipo": "clip",
+      "archivo": "/home/claude/buzzy/inicio/clip2.mp4",
+      "dur": 6.0,
+      "banda": false,
+      "textos": [
+        {
+          "t0": 0.2,
+          "t1": 3.0,
+          "texto": "Bachillerato · Licenciaturas\nMaestrías",
+          "pastilla": "100% EN LÍNEA",
+          "y": 520
+        },
+        {
+          "t0": 3.1,
+          "t1": 6.0,
+          "texto": "A tu ritmo, desde tu celular",
+          "y": 520
+        }
+      ]
+    },
+    {
+      "tipo": "clip",
+      "archivo": "/home/claude/buzzy/inicio/clip3.mp4",
+      "dur": 4.0,
+      "textos": [
+        {
+          "t0": 0.1,
+          "t1": 4.0,
+          "texto": "Con Beca UDEP pagas menos",
+          "pastilla": "RVOE ANTE LA SEGE"
+        }
+      ]
+    },
+    {
+      "tipo": "tarjeta",
+      "dur": 8.0,
+      "escena": {
+        "tipo": "checks",
+        "dur": 4.5,
+        "titulo": "Con Beca UDEP pagas",
+        "items": [
+          [
+            "Bachillerato $1,300",
+            "costo normal $2,370 al mes"
+          ],
+          [
+            "Licenciatura $1,400",
+            "costo normal $4,300 al mes"
+          ],
+          [
+            "Maestría $2,120",
+            "costo normal $4,320 al mes"
+          ]
+        ]
+      }
+    },
+    {
+      "tipo": "clip",
+      "archivo": "/home/claude/buzzy/inicio/clip4.mp4",
+      "desde": 3.0,
+      "dur": 3.0,
+      "textos": [
+        {
+          "t0": 0.1,
+          "t1": 3.0,
+          "texto": "Inscripción GRATIS",
+          "estilo": "grande"
+        }
+      ]
+    },
+    {
+      "tipo": "tarjeta",
+      "dur": 4.4,
+      "escena": {
+        "tipo": "cierre",
+        "programas": "Bachillerato · Licenciaturas\nMaestrías 100% en línea"
+      }
+    }
+  ],
+  "texto": "¿Cuándo puedo empezar? 📅 En UDEP Connect hay varios ingresos al año. Escríbenos, te decimos cuándo es el próximo inicio y reservas tu lugar para empezar 2027 estudiando.\n\n✅ Bachillerato, 8 licenciaturas y 4 maestrías 100% en línea\n✅ Plataforma abierta 24/7, desde tu celular o computadora\n✅ Validez oficial (RVOE ante la SEGE)\n\n💰 Costo normal → con Beca UDEP:\n• Bachillerato: $2,370 → $1,300 al mes\n• Licenciatura: $4,300 → $1,400 al mes\n• Maestría: $4,320 → $2,120 al mes\nInscripción GRATIS.\n\n📲 Pide informes por WhatsApp: 444 519 3359\n\n#UDEPConnect #Estudia2027 #EstudiaEnLinea #SanLuisPotosi #ValidezOficial #EducacionEnLinea"
+}
