@@ -60,11 +60,11 @@ Límite: 20 publicaciones. Sin repetir ganchos de noviembre y diciembre. Sin pub
 
 | # | Fecha | Formato | Programa | Tema / gancho | Estado |
 |---|---|---|---|---|---|
-| 1 | Sáb 2 ene 18:00 | Reel | Bachillerato | ¿Solo tienes tiempo en la noche? Tu prepa a cualquier hora | ⏳ |
-| 2 | Lun 4 ene 19:00 | Carrusel | General | Qué necesitas para estudiar en línea | ⏳ |
-| 3 | Mar 5 ene 19:00 | Reel | Lic. Contaduría | ¿Te ves con tu propio despacho contable? | ⏳ |
-| 4 | Mié 6 ene 19:00 | Reel | Maestría en Administración Empresarial | ¿Quieres llegar a un puesto directivo? | ⏳ |
-| 5 | Jue 7 ene 19:00 | Carrusel | Lic. Derecho | ¿Derecho es para ti? 4 señales | ⏳ |
+| 1 | Sáb 2 ene 18:00 | Reel | Bachillerato | ¿Solo tienes tiempo en la noche? Tu prepa a cualquier hora | ✅ |
+| 2 | Lun 4 ene 19:00 | Carrusel | General | Qué necesitas para estudiar en línea | ✅ |
+| 3 | Mar 5 ene 19:00 | Reel | Lic. Contaduría | ¿Te ves con tu propio despacho contable? | ✅ |
+| 4 | Mié 6 ene 19:00 | Reel | Maestría en Administración Empresarial | ¿Quieres llegar a un puesto directivo? | ✅ |
+| 5 | Jue 7 ene 19:00 | Carrusel | Lic. Derecho | ¿Derecho es para ti? 4 señales | ✅ |
 | 6 | Sáb 9 ene 18:00 | Carrusel | General | 5 tips para estudiar en línea si trabajas | ⏳ |
 | 7 | Lun 11 ene 19:00 | Reel | Lic. Mercadotecnia Internacional | Lleva una marca a redes y a otros países | ⏳ |
 | 8 | Mar 12 ene 19:00 | Carrusel | Maestría en Educación | Lo que vas a dominar como docente | ⏳ |

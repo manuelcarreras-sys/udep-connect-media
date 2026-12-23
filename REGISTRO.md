@@ -69,3 +69,17 @@ Nota 2026-12-15 (tarea Buzzy): revisión en Metricool: del 7 al 15 dic todas PUB
 Nota 2026-12-21: a petición de Juan, con Buzzy ya reconectado, el Reel del 26 dic se rehízo con Buzzy y se reemplazó en Metricool (misma fecha, hora y texto; isAiGenerated true); por eso cambió su ID. El del 17 dic ya había salido con el diseño normal. Revisión: 16, 17 y 19 dic PUBLICADAS en Instagram y Facebook.
 
 **Conteo diciembre 2026: 20 de 20 (mes completo)**
+
+Nota 2026-12-22: revisión semanal: del 14 al 22 dic todas PUBLICADAS en Instagram y Facebook (7 de 7); las del 26 al 30 dic tienen la hora correcta. Se planeó enero 2027 en PLAN.md.
+
+## Enero 2027
+
+| Fecha y hora (CDMX) | Formato | Programa | Tema / gancho | Archivo de contenido | ID Metricool |
+|---|---|---|---|---|---|
+| 2027-01-02 18:00 | Reel | Bachillerato | ¿Solo tienes tiempo de noche? Tu prepa a cualquier hora | contenido/2027-01-02-reel-bachillerato-noche.json | 481625158 |
+| 2027-01-04 19:00 | Carrusel (5) | General | ¿Qué necesitas para estudiar en línea? | contenido/2027-01-04-carrusel-que-necesitas.json | 481625173 |
+| 2027-01-05 19:00 | Reel | Lic. Contaduría | ¿Te ves con tu propio despacho contable? | contenido/2027-01-05-reel-contaduria-despacho.json | 481625190 |
+| 2027-01-06 19:00 | Reel | Maestría en Administración Empresarial | ¿Quieres un puesto directivo? | contenido/2027-01-06-reel-maestria-empresarial-directivo.json | 481625211 |
+| 2027-01-07 19:00 | Carrusel (5) | Lic. Derecho | ¿Derecho es para ti? 4 señales | contenido/2027-01-07-carrusel-derecho-para-ti.json | 481625228 |
+
+**Conteo enero 2027: 5 de 20**
