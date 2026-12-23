@@ -1,0 +1,72 @@
+{
+  "tipo": "carrusel",
+  "fecha": "2027-01-04T19:00:00",
+  "salida": "carruseles/2027-01-04-que-necesitas",
+  "slides": [
+    {
+      "tipo": "portada",
+      "etiqueta": "ESTUDIA EN LÍNEA",
+      "titulo": "¿Qué necesitas para estudiar en línea?",
+      "sub": "Menos de lo que imaginas"
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Lo que necesitas",
+      "items": [
+        [
+          "Celular o computadora",
+          "con conexión a internet"
+        ],
+        [
+          "Tu tiempo, a tu ritmo",
+          "plataforma abierta 24/7"
+        ],
+        [
+          "El requisito de tu nivel",
+          "te lo explicamos por WhatsApp"
+        ]
+      ]
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Lo que NO necesitas",
+      "items": [
+        [
+          "Trasladarte",
+          "todo es 100% en línea"
+        ],
+        [
+          "Horarios fijos",
+          "estudias cuando puedas"
+        ],
+        [
+          "Pagar inscripción",
+          "es GRATIS con Beca UDEP"
+        ]
+      ]
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Con Beca UDEP pagas",
+      "items": [
+        [
+          "Bachillerato: $1,300",
+          "costo normal $2,370 al mes"
+        ],
+        [
+          "Licenciatura: $1,400",
+          "costo normal $4,300 al mes"
+        ],
+        [
+          "Maestría: $2,120",
+          "costo normal $4,320 al mes"
+        ]
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "titulo": "Empieza 2027 estudiando desde tu casa"
+    }
+  ],
+  "texto": "¿Qué necesitas para estudiar en línea? 💻 Menos de lo que imaginas.\n\n✅ Un celular o computadora con internet\n✅ Tu tiempo, a tu ritmo: la plataforma Moodle está abierta 24/7\n✅ El requisito de tu nivel (certificado de secundaria para la prepa, título de licenciatura para maestría)\n\n❌ No necesitas trasladarte ni tener horarios fijos.\n\nEn UDEP Connect tienes Bachillerato, 8 licenciaturas y 4 maestrías 100% en línea, con validez oficial (RVOE ante la SEGE).\n\n💰 Costo normal → con Beca UDEP:\n• Bachillerato: $2,370 → $1,300 al mes\n• Licenciatura: $4,300 → $1,400 al mes\n• Maestría: $4,320 → $2,120 al mes\nInscripción GRATIS.\n\n📲 Pide informes por WhatsApp: 444 519 3359\n\n#UDEPConnect #EstudiaEnLinea #EducacionEnLinea #Estudia2027 #SanLuisPotosi #ValidezOficial"
+}

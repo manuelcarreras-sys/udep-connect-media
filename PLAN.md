@@ -53,3 +53,30 @@ Límite: 20 publicaciones. Sin repetir ganchos de noviembre.
 | 18 | Lun 28 dic 19:00 | Carrusel | Bachillerato | 3 razones para terminar la prepa en 2027 | ✅ |
 | 19 | Mar 29 dic 19:00 | Carrusel | Lic. Mercadotecnia Internacional | Marketing digital y comercio internacional: dónde trabajas | ✅ |
 | 20 | Mié 30 dic 19:00 | Reel | General | Inicia 2027 estudiando: varios ingresos al año, aparta tu lugar | ✅ |
+
+# Calendario de contenido UDEP Connect — enero 2027
+
+Límite: 20 publicaciones. Sin repetir ganchos de noviembre y diciembre. Sin publicación el 1 de enero.
+
+| # | Fecha | Formato | Programa | Tema / gancho | Estado |
+|---|---|---|---|---|---|
+| 1 | Sáb 2 ene 18:00 | Reel | Bachillerato | ¿Solo tienes tiempo en la noche? Tu prepa a cualquier hora | ⏳ |
+| 2 | Lun 4 ene 19:00 | Carrusel | General | Qué necesitas para estudiar en línea | ⏳ |
+| 3 | Mar 5 ene 19:00 | Reel | Lic. Contaduría | ¿Te ves con tu propio despacho contable? | ⏳ |
+| 4 | Mié 6 ene 19:00 | Reel | Maestría en Administración Empresarial | ¿Quieres llegar a un puesto directivo? | ⏳ |
+| 5 | Jue 7 ene 19:00 | Carrusel | Lic. Derecho | ¿Derecho es para ti? 4 señales | ⏳ |
+| 6 | Sáb 9 ene 18:00 | Carrusel | General | 5 tips para estudiar en línea si trabajas | ⏳ |
+| 7 | Lun 11 ene 19:00 | Reel | Lic. Mercadotecnia Internacional | Lleva una marca a redes y a otros países | ⏳ |
+| 8 | Mar 12 ene 19:00 | Carrusel | Maestría en Educación | Lo que vas a dominar como docente | ⏳ |
+| 9 | Mié 13 ene 19:00 | Reel | Lic. Ing. Industrial | ¿Te ves dirigiendo una planta? | ⏳ |
+| 10 | Jue 14 ene 19:00 | Carrusel | Bachillerato | Preguntas frecuentes de la prepa en línea | ⏳ |
+| 11 | Sáb 16 ene 18:00 | Reel | Lic. Pedagogía | ¿Te gusta enseñar? | ⏳ |
+| 12 | Lun 18 ene 19:00 | Carrusel | Maestría en Derecho Laboral | Qué dominas y dónde creces | ⏳ |
+| 13 | Mar 19 ene 19:00 | Reel | Lic. Administración | Haz crecer el negocio familiar | ⏳ |
+| 14 | Mié 20 ene 19:00 | Carrusel | Lic. Centros de Salud | Qué dominas y dónde trabajas | ⏳ |
+| 15 | Jue 21 ene 19:00 | Reel | General | ¿Dejaste tus estudios a medias? Retómalos | ⏳ |
+| 16 | Sáb 23 ene 18:00 | Carrusel | Lic. Trabajo Social | Lo que vas a dominar | ⏳ |
+| 17 | Lun 25 ene 19:00 | Reel | Maestría en Derecho Penal | Domina los juicios orales | ⏳ |
+| 18 | Mar 26 ene 19:00 | Carrusel | General | ¿Bachillerato, licenciatura o maestría? Tu siguiente paso | ⏳ |
+| 19 | Mié 27 ene 19:00 | Reel | Bachillerato | Termina la prepa y sigue con tu licenciatura | ⏳ |
+| 20 | Sáb 30 ene 18:00 | Reel | General | Inscripción GRATIS con Beca UDEP: escríbenos hoy | ⏳ |

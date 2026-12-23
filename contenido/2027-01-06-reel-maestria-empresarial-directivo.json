@@ -1,0 +1,60 @@
+{
+  "tipo": "reel",
+  "fecha": "2027-01-06T19:00:00",
+  "salida": "reels/2027-01-06-maestria-empresarial-directivo",
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "dur": 3.0,
+      "lineas": [
+        "¿Quieres un",
+        "puesto directivo?"
+      ],
+      "sub": "Maestría 100% en línea.",
+      "ilustracion": "clase"
+    },
+    {
+      "tipo": "pastilla",
+      "dur": 3.5,
+      "titulo": "Maestría en",
+      "pastilla": "ADMINISTRACIÓN",
+      "materias": [
+        "Planeación Estratégica",
+        "Finanzas Corporativas",
+        "Alta Dirección"
+      ]
+    },
+    {
+      "tipo": "checks",
+      "dur": 4.0,
+      "titulo": "¿Dónde creces?",
+      "items": [
+        [
+          "Alta dirección",
+          "dirección general"
+        ],
+        [
+          "Consultoría estratégica",
+          "firmas independientes"
+        ],
+        [
+          "Tu propia empresa",
+          "fúndala y dirígela"
+        ]
+      ]
+    },
+    {
+      "tipo": "precio",
+      "dur": 4.0,
+      "titulo": "Maestría en línea",
+      "normal": "$4,320 al mes",
+      "beca": "$2,120 al mes"
+    },
+    {
+      "tipo": "cierre",
+      "dur": 4.5,
+      "programas": "Maestría en Administración\nEmpresarial con RVOE"
+    }
+  ],
+  "texto": "¿Quieres llegar a un puesto directivo? 📈 La Maestría en Administración Empresarial 100% en línea de UDEP Connect te forma en estrategia, liderazgo y gestión, sin pausar tu carrera.\n\nAlgunas materias: Planeación Estratégica, Finanzas Corporativas, Toma de Decisiones en Finanzas y Alta Dirección.\n\n¿Dónde puedes crecer? Alta dirección, consultoría estratégica, posiciones gerenciales o tu propia empresa.\n\n✅ 2 años (6 cuatrimestres), validez oficial (RVOE ante la SEGE)\n📌 Requisito: título de licenciatura\n\n💰 Costo normal: $4,320 al mes. Con Beca UDEP pagas solo $2,120 al mes y tu inscripción es GRATIS.\n\n📲 Pide informes por WhatsApp: 444 519 3359\n\n#UDEPConnect #MaestriaEnLinea #Administracion #Liderazgo #Posgrado #SanLuisPotosi"
+}

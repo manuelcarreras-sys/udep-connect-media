@@ -1,0 +1,68 @@
+{
+  "tipo": "reel",
+  "fecha": "2027-01-02T18:00:00",
+  "salida": "reels/2027-01-02-bachillerato-noche",
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "dur": 3.0,
+      "lineas": [
+        "¿Solo tienes",
+        "tiempo de noche?"
+      ],
+      "sub": "Tu prepa, a cualquier hora.",
+      "ilustracion": "movil"
+    },
+    {
+      "tipo": "checks",
+      "dur": 4.0,
+      "titulo": "Estudia cuando puedas",
+      "items": [
+        [
+          "Plataforma 24/7",
+          "a la hora que puedas"
+        ],
+        [
+          "Desde tu celular",
+          "o tu computadora"
+        ],
+        [
+          "Sin traslados",
+          "estudias desde tu casa"
+        ]
+      ]
+    },
+    {
+      "tipo": "checks",
+      "dur": 4.0,
+      "titulo": "Bachillerato en línea",
+      "items": [
+        [
+          "Terminas en 2 años",
+          "a tu ritmo"
+        ],
+        [
+          "Validez oficial",
+          "RVOE ante la SEGE"
+        ],
+        [
+          "Requisito",
+          "certificado de secundaria"
+        ]
+      ]
+    },
+    {
+      "tipo": "precio",
+      "dur": 4.0,
+      "titulo": "Prepa en línea",
+      "normal": "$2,370 al mes",
+      "beca": "$1,300 al mes"
+    },
+    {
+      "tipo": "cierre",
+      "dur": 4.5,
+      "programas": "Bachillerato 100% en línea\ncon RVOE ante la SEGE"
+    }
+  ],
+  "texto": "¿Solo tienes tiempo en la noche? 🌙 Con el Bachillerato 100% en línea de UDEP Connect estudias a la hora que puedas: la plataforma está abierta 24/7, de día, de noche o en fin de semana.\n\n✅ Desde tu celular o computadora, sin traslados\n✅ Terminas en 2 años\n✅ Validez oficial (RVOE ante la SEGE)\n📄 Requisito: certificado de secundaria\n\n💰 Costo normal: $2,370 al mes. Con Beca UDEP pagas solo $1,300 al mes y tu inscripción es GRATIS.\n\n📲 Pide informes por WhatsApp: 444 519 3359\n\n#UDEPConnect #PrepaEnLinea #BachilleratoEnLinea #TerminaTuPrepa #SanLuisPotosi #ValidezOficial"
+}

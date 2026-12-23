@@ -1,0 +1,60 @@
+{
+  "tipo": "reel",
+  "fecha": "2027-01-05T19:00:00",
+  "salida": "reels/2027-01-05-contaduria-despacho",
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "dur": 3.0,
+      "lineas": [
+        "¿Te ves con tu",
+        "propio despacho?"
+      ],
+      "sub": "Estudia Contaduría en línea.",
+      "ilustracion": "panel"
+    },
+    {
+      "tipo": "pastilla",
+      "dur": 3.5,
+      "titulo": "Licenciatura en",
+      "pastilla": "CONTADURÍA",
+      "materias": [
+        "Contabilidad",
+        "Auditoría",
+        "Planeación fiscal"
+      ]
+    },
+    {
+      "tipo": "checks",
+      "dur": 4.0,
+      "titulo": "¿Dónde trabajas?",
+      "items": [
+        [
+          "Tu propio despacho",
+          "asesoría fiscal y contable"
+        ],
+        [
+          "Empresas y despachos",
+          "sector privado"
+        ],
+        [
+          "Gobierno",
+          "sector público"
+        ]
+      ]
+    },
+    {
+      "tipo": "precio",
+      "dur": 4.0,
+      "titulo": "Licenciatura en línea",
+      "normal": "$4,300 al mes",
+      "beca": "$1,400 al mes"
+    },
+    {
+      "tipo": "cierre",
+      "dur": 4.5,
+      "programas": "Contador Público y Auditor\ncon RVOE ante la SEGE"
+    }
+  ],
+  "texto": "¿Te ves con tu propio despacho contable? 📊 Estudia la Licenciatura en Contador Público y Auditor 100% en línea con UDEP Connect.\n\nAprendes a elaborar estados financieros, hacer planeación fiscal, auditoría administrativa y financiera, y control presupuestal.\n\n¿Dónde puedes trabajar? En tu propio despacho como asesor fiscal y contable, en despachos, empresas y consultorías, o en el sector público.\n\n✅ Terminas en 3 años, a tu ritmo\n✅ Validez oficial (RVOE ante la SEGE)\n\n💰 Costo normal: $4,300 al mes. Con Beca UDEP pagas solo $1,400 al mes y tu inscripción es GRATIS.\n\n📲 Pide informes por WhatsApp: 444 519 3359\n\n#UDEPConnect #Contaduria #ContadorPublico #Emprende #LicenciaturaEnLinea #SanLuisPotosi"
+}
